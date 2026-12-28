@@ -25,7 +25,7 @@ configurations {
 ext {
     jwtVersion = "0.13.0"
     openApi = "3.1.1"
-    mapStruct = "1.6.3"
+    mapStruct = "1.7.0"
     springModulithVersion = "2.2.0"
     lombokMapstruct = "0.2.0"
     temporalVersion = "1.42.0"
